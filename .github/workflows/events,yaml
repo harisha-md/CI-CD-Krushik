@@ -1,0 +1,13 @@
+name: checkout
+on:
+  push:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        runs: |
+           git clone https://github.com/harisha-md/CI-CD-Krushik.git
+           cd CI-CD-Krushik
+           ls -lrt
+           
